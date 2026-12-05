@@ -8,7 +8,7 @@ Revisi 4 Desember 2026. Fiscycle menguji kemampuan forecasting pH, suhu air, dan
 | E02 — Lag-Based Forecasting | Apakah observasi masa lalu yang dijadikan fitur memberi nilai tambah? | Versi awal diuji di validation |
 | E03 — Advanced Feature Engineering | Apakah fitur sensor, waktu, dan cuaca meningkatkan performa? | Versi awal diuji di validation |
 | E04 — Individual Model & Hyperparameter Optimization | Apakah konfigurasi model individual meningkatkan skor validation pada fitur hasil E02/E03? | Versi awal diuji di validation |
-| E05 — Hybrid & Ensemble Modelling | Apakah kombinasi prediksi memberi peningkatan pada pasangan yang sama? | Versi awal diuji di validation |
+| E05 — Hybrid & Ensemble Modelling | Apakah kombinasi prediksi memberi peningkatan pada pasangan yang sama? | Lima konfigurasi diuji di validation |
 
 ## Data dan split bersama
 
@@ -26,7 +26,13 @@ Laporkan N, MAE, RMSE, dan R² per tugas pada validation. MAE adalah metrik utam
 
 ## Versi awal E02–E05
 
-E02 menambah lag IoT 15 dan 30 menit dengan toleransi ±90 detik dan satu segmen. E03 menambah rolling mean IoT 30 menit, selisih suhu air–udara, dan fitur siklus jam. Keduanya memakai Linear Regression. E04 menggabungkan fitur E02/E03, lalu memilih antara dua konfigurasi Ridge dan satu Histogram Gradient Boosting pada blok internal train dengan pemisahan waktu label. Model terpilih di-fit ulang pada train penuh. E05 memakai rata-rata berbobot sama dari prediksi E02, E03, dan E04. E05 juga menampilkan MAE per tugas untuk lima eksperimen dan rata-rata persentase perubahan MAE terhadap E01.
+E02 menambah lag IoT 15 dan 30 menit dengan toleransi ±90 detik dan satu segmen. E03 menambah rolling mean IoT 30 menit, selisih suhu air–udara, dan fitur siklus jam. Keduanya memakai Linear Regression. E04 menggabungkan fitur E02/E03, lalu memilih antara dua konfigurasi Ridge dan satu Histogram Gradient Boosting pada blok internal train dengan pemisahan waktu label. Model terpilih di-fit ulang pada train penuh.
+
+## Seleksi ensemble E05
+
+E05.1 merata-ratakan E02 dan E03. E05.2 mempertahankan rata-rata awal E02, E03, dan E04. E05.3 merata-ratakan semua model E01–E04. E05.4 memilih dua model dengan MAE inner-validation terkecil, sementara E05.5 memakai bobot sebanding dengan invers MAE inner-validation. Jika ada MAE nol, bobot dibagi rata pada model yang mencapai nol.
+
+Semua model inner memakai batas waktu yang sama pada 80% origin train. Kandidat E04 untuk prediksi inner dipilih pada blok yang lebih awal lagi di dalam inner-train. Pasangan fit yang labelnya mencapai blok berikutnya dikeluarkan. Konfigurasi E05 final per tugas dipilih dengan MAE inner-validation dan diterapkan ke prediksi full-train yang tersimpan. Tabel perbandingan membedakan konfigurasi yang dibekukan dari pemenang yang teramati pada main-validation. Ringkasan makro merata-ratakan persentase perbaikan MAE dari sembilan tugas dengan bobot sama.
 
 ## Handoff final
 

@@ -78,7 +78,16 @@ Path relatif terhadap folder proyek. Semua hash dihitung dengan SHA-256.
 - Notebook E05 juga membandingkan kelima eksperimen dengan Linear Regression IoT saja. Sebanyak 31.668 origin, waktu target, dan nilai aktual cocok. Rata-rata penurunan MAE terhadap IoT saja sebesar 6,63% (E01), 12,10% (E02), 11,27% (E03), 6,18% (E04), dan 11,25% (E05). Tabel enam konfigurasi dan sembilan tugas tersimpan di `eksperimen_fiscycle/hasil/comparison_vs_iot_only.csv`.
 - Dua belas notebook aktif dirapikan dengan path CSV langsung dan alur train–predict yang lebih pendek. Semua dijalankan di salinan sementara. Data final, split, prediksi, dan metrik hasil rerun cocok byte demi byte dengan CSV yang tersimpan. Folder kerja masing-masing notebook dicatat di README.
 
+## Pengembangan ensemble E05 | 5 Desember 2026
+
+- Notebook E05 mengevaluasi tiga ensemble bobot sama, satu ensemble selektif, dan satu ensemble invers MAE. E05.2 mereproduksi ensemble awal E02/E03/E04. E01–E04 dan data bersama dipertahankan.
+- Seleksi anggota E05.4, bobot E05.5, dan konfigurasi E05 per tugas menggunakan blok 20% terakhir origin train. Pemilihan kandidat E04 untuk blok tersebut memakai satu blok yang lebih awal. Pada kedua batas internal, pasangan fit dibatasi agar labelnya tersedia sebelum periode evaluasi berikutnya.
+- Kelima ensemble, empat model individual, dan acuan IoT saja memakai 31.668 pasangan validation yang identik. E05 terpilih menurunkan rata-rata makro MAE sebesar 5,5703% terhadap E01 dan 12,2291% terhadap IoT saja. Dibanding model individual terbaik per tugas, E05 terpilih menang tipis pada 4 dari 9 tugas dan memiliki rata-rata makro MAE 0,6435% lebih tinggi. Selisih perbaikan terhadap E01 antara E05.4 dan E05.1 hanya 0,0027 poin persentase.
+- Seluruh cell dijalankan dari kernel baru. Formula untuk kelima ensemble, 45 baris metrik, konfigurasi final per tugas, dan kesetaraan E05.2 dengan hasil awal dihitung ulang secara independen. Sembilan CSV hasil tersedia di `eksperimen_fiscycle/hasil/` setelah notebook dijalankan. Notebook menyimpan tabel serta tiga grafik validation untuk review.
+
 ## Open questions
+
+- Uji test akhir menunggu konfigurasi final dari tim. Hasil dari satu periode validation belum menetapkan keunggulan yang stabil pada periode lain.
 
 - Sumber logger asli, arti kode sensor, satuan dan kalibrasi turbidity, dan batas ukur belum dikonfirmasi. Flag untuk bacaan 0/100, lonjakan, serta rentetan nilai tidak mengubah label sensor secara otomatis.
 - Model spesifik dan waktu publikasi Open-Meteo belum tercatat. Timestamp dan unit ekspor GEE hanya diasumsikan saat perbandingan. Belum tersedia ground truth cuaca lokal untuk verifikasi akurasi absolut.
