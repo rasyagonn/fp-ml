@@ -4,8 +4,8 @@
 
 Repo ini berisi 20.316 origin train dan validation, notebook E01-E05, EDA, dan acuan IoT saja. Dataset lengkap dan label locked test dikelola di workspace riset. [EDA](eda.ipynb) memakai data train yang tersedia di repo. Path lokal dan hash di riwayat berikut merujuk pada workspace riset asal.
 
-- Scope aktif per 5 Desember 2026: landasan bersama dan versi awal E01–E05 untuk pengembangan tim.
-- Status: PASS. Landasan dan kelima eksperimen versi awal berhasil dijalankan dan diverifikasi pada validation.
+- Scope aktif per 5 Desember 2026: audit suhu, reproduksibilitas, dan koreksi metodologi E01–E04.
+- Status: PASS. Artefak development dan E01–E04 berhasil diverifikasi pada validation.
 - Locked test: dataset, split, dan pasangan waktu sudah disiapkan. Notebook modeling membaca train dan validation saja. Evaluasi test menunggu freeze konfigurasi.
 - Berikutnya: pengembangan fitur, model, dan ensemble oleh tim sesuai [EXPERIMENTS.md](EXPERIMENTS.md).
 - Tanggal setup: 1 Desember 2026
@@ -85,8 +85,16 @@ Path relatif terhadap folder proyek. Semua hash dihitung dengan SHA-256.
 - Kelima ensemble, empat model individual, dan acuan IoT saja memakai 31.668 pasangan validation yang identik. E05 terpilih menurunkan rata-rata makro MAE sebesar 5,5703% terhadap E01 dan 12,2291% terhadap IoT saja. Dibanding model individual terbaik per tugas, E05 terpilih menang tipis pada 4 dari 9 tugas dan memiliki rata-rata makro MAE 0,6435% lebih tinggi. Selisih perbaikan terhadap E01 antara E05.4 dan E05.1 hanya 0,0027 poin persentase.
 - Seluruh cell dijalankan dari kernel baru. Formula untuk kelima ensemble, 45 baris metrik, konfigurasi final per tugas, dan kesetaraan E05.2 dengan hasil awal dihitung ulang secara independen. Sembilan CSV hasil tersedia di `eksperimen_fiscycle/hasil/` setelah notebook dijalankan. Notebook menyimpan tabel serta tiga grafik validation untuk review.
 
-## Open questions
 
+## Koreksi metodologi E01–E04 | 5 Desember 2026
+
+- Audit train menemukan 23 suhu nol pada 23 Agustus 2026 pukul 13:51:57–15:22:57 WIB. Semuanya bersamaan dengan kekeruhan nol dan berada di sekitar bacaan air 27,87–28,06 °C saat suhu udara 31,8–32,0 °C. Ke-23 nilai suhu itu dimask sebagai missing pada data kerja. Flag asli dipertahankan, dan setiap token tercatat dengan alasan `invalid_water_temp_zero_episode`. Penyebab spesifik pada sensor atau logger belum dikonfirmasi.
+- Split 70/15/15, timestamp target, segmentasi, dan temporal alignment direproduksi untuk periode train dan validation. Indeks pasangan dan split manifest penuh cocok byte demi byte dengan arsip. Ketiga raw CSV cocok dengan hash terdaftar. Bagian locked test dipertahankan byte demi byte tanpa membaca labelnya untuk evaluasi.
+- E01 menghasilkan dua CSV acuan IoT saja dari pasangan train dan validation yang sama dengan baseline delapan fitur. E01 IoT + cuaca unggul pada delapan dari sembilan tugas. E02 menguji enam lag tetap dan E03 tetap independen dengan enam fitur turunan. Prediksi E01–E04 sebelumnya direproduksi pada 31.668 pasangan validation.
+- E04 menghasilkan 36 baris metrik kandidat, 126.672 prediksi kandidat, dan sembilan konfigurasi terpilih. Linear Regression 20 fitur mengurangi MAE makro 5,74% terhadap E01, dengan MAE lebih rendah pada delapan dari sembilan tugas. E04 terpilih meningkatkan MAE makro 1,83% terhadap E01. HistGradientBoosting dipilih pada tiga horizon suhu air, tetapi MAE validation lebih tinggi daripada acuan 20 fitur pada ketiganya. Perbedaan makro antara masing-masing Ridge dan acuan 20 fitur kurang dari 0,04 poin persentase saat diukur terhadap E01.
+- Notebook yang terdampak dijalankan ulang dalam urutan dependensi menggunakan Python 3.13.3, pandas 3.1.0, NumPy 2.5.4, dan scikit-learn 1.9.1. Semua prediksi validation diverifikasi terhadap indeks yang dibekukan. Metrik setiap kandidat dan pemilihan E04 dihitung ulang dari CSV.
+
+## Open questions
 - Uji test akhir menunggu konfigurasi final dari tim. Hasil dari satu periode validation belum menetapkan keunggulan yang stabil pada periode lain.
 
 - Sumber logger asli, arti kode sensor, satuan dan kalibrasi turbidity, dan batas ukur belum dikonfirmasi. Flag untuk bacaan 0/100, lonjakan, serta rentetan nilai tidak mengubah label sensor secara otomatis.

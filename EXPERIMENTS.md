@@ -22,11 +22,15 @@ Revisi 4 Desember 2026. Fiscycle menguji kemampuan forecasting pH, suhu air, dan
 
 E01 memakai `LinearRegression` bawaan Scikit-learn untuk satu model per kombinasi sensor dan horizon. Delapan fitur pada origin adalah `ph`, `water_temp`, `turbidity`, `air_temperature`, `relative_humidity`, `precipitation`, `solar_radiation`, dan `wind_speed`. `SimpleImputer(strategy="median")` dan model sama-sama di-fit pada pasangan train untuk tugas terkait. Validation memakai pipeline yang sudah terlatih. E01 memakai fitur asli dan konfigurasi default, tanpa lag, feature engineering, atau tuning.
 
+Acuan IoT saja memakai `ph`, `water_temp`, dan `turbidity` dengan Linear Regression yang dilatih dan dievaluasi pada pasangan yang sama. E01 menghasilkan dua CSV acuan untuk E05.
+
 Laporkan N, MAE, RMSE, dan R² per tugas pada validation. MAE adalah metrik utama. Bandingkan error bersatuan asli pada sensor yang sama. Arsip baseline forecasting manual disimpan bersama data riset.
 
 ## Versi awal E02–E05
 
-E02 menambah lag IoT 15 dan 30 menit dengan toleransi ±90 detik dan satu segmen. E03 menambah rolling mean IoT 30 menit, selisih suhu air–udara, dan fitur siklus jam. Keduanya memakai Linear Regression. E04 menggabungkan fitur E02/E03, lalu memilih antara dua konfigurasi Ridge dan satu Histogram Gradient Boosting pada blok internal train dengan pemisahan waktu label. Model terpilih di-fit ulang pada train penuh.
+E02 menguji satu konfigurasi tetap yang menambah enam lag IoT 15 dan 30 menit dengan toleransi ±90 detik dan satu segmen. E03 menguji enam fitur turunan secara independen dengan rolling mean IoT 30 menit, selisih suhu air–udara, dan fitur siklus jam. Keduanya memakai Linear Regression dengan delapan fitur asli sebagai input awal.
+
+E04 memakai 20 fitur gabungan dan memilih antara dua konfigurasi Ridge dan satu HistGradientBoosting pada blok internal train dengan pemisahan waktu label. Linear Regression dengan 20 fitur menjadi acuan terpisah untuk mengisolasi dampak algoritma. Keempat kandidat di-fit ulang pada train penuh dan dilaporkan pada pasangan validation yang sama.
 
 ## Seleksi ensemble E05
 
