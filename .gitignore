@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+/dataset/
+/data/
+/results/
+/eksperimen_fiscycle/hasil/*
+!/eksperimen_fiscycle/hasil/reference_iot_only_predictions.csv
+!/eksperimen_fiscycle/hasil/reference_iot_only_metrics.csv
