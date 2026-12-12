@@ -78,6 +78,16 @@ Path relatif terhadap folder proyek. Semua hash dihitung dengan SHA-256.
 - Notebook E05 juga membandingkan kelima eksperimen dengan Linear Regression IoT saja. Sebanyak 31.668 origin, waktu target, dan nilai aktual cocok. Rata-rata penurunan MAE terhadap IoT saja sebesar 6,63% (E01), 12,10% (E02), 11,27% (E03), 6,18% (E04), dan 11,25% (E05). Tabel enam konfigurasi dan sembilan tugas tersimpan di `eksperimen_fiscycle/hasil/comparison_vs_iot_only.csv`.
 - Dua belas notebook aktif dirapikan dengan path CSV langsung dan alur train–predict yang lebih pendek. Semua dijalankan di salinan sementara. Data final, split, prediksi, dan metrik hasil rerun cocok byte demi byte dengan CSV yang tersimpan. Folder kerja masing-masing notebook dicatat di README.
 
+## Integrasi E05 dengan notebook tim | 12 Desember 2026
+
+- Integrasi berangkat dari `main` pada commit `f3d774b`. E05 membaca output E01–E04 tim pada pasangan validation resmi. Tiga ensemble bobot sama menggunakan prediksi langsung dari CSV tersebut.
+- `eksperimen_fiscycle/prepare_e05_inner.py` membuat prediksi inner-validation dengan menjalankan ulang cell kode E01–E04 pada salinan train. Batasnya ada pada 80% origin train. Pasangan fit dengan label yang mencapai sisi evaluasi dikeluarkan. Seleksi fitur E02 dan optimasi E04 dilakukan ulang dalam blok train yang lebih awal.
+- Untuk reproduksi, jalankan E01–E04 dari folder `eksperimen_fiscycle`, jalankan `python prepare_e05_inner.py` dari folder yang sama, lalu jalankan E05. Tahap inner menjalankan kembali benchmark dan tuning E04 sehingga lebih lama daripada penggabungan prediksi di E05.
+- Rerun E01–E04 menghasilkan 31.668 pasangan validation yang identik. Inner-validation mulai 6 Oktober 2026 pukul 14:38:02 WIB dan menghasilkan 29.913 pasangan per model. CatBoost terpilih untuk E04 di kedua periode. E04 menggunakan 79 fitur di train penuh dan 81 fitur di train bagian awal setelah seleksi lag diulang.
+- Lima skenario E05 menghasilkan 158.340 prediksi dan 45 baris metrik. Formula, anggota, bobot, dan metrik dihitung ulang dari CSV. Semua 16 code cell E05 berhasil dijalankan, dengan tiga grafik tersimpan di notebook. Rerun E05 mereproduksi seluruh CSV hasil secara identik. Test tetap terkunci.
+- Seleksi di inner-validation memilih E05.4 untuk kesembilan tugas. Pada validation utama, E05.4 menurunkan MAE makro 22,08% terhadap E01, sementara E04 menurunkannya 22,70%. E05.4 mengungguli E04 pada tiga horizon pH. E04 unggul pada semua horizon suhu dan kekeruhan. E05.2 menjadi ensemble bobot sama terbaik dengan penurunan 21,88% terhadap E01.
+- Eksekusi memakai Python 3.13.3, pandas 3.1.0, NumPy 2.5.4, scikit-learn 1.9.1, CatBoost 1.2.10, dan Optuna 5.0.0. `requirements.txt` mematok Optuna 5.1.0.
+
 ## Open questions
 
 - Sumber logger asli, arti kode sensor, satuan dan kalibrasi turbidity, dan batas ukur belum dikonfirmasi. Flag untuk bacaan 0/100, lonjakan, serta rentetan nilai tidak mengubah label sensor secara otomatis.
