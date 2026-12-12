@@ -1,0 +1,181 @@
+target_variable,horizon_minutes,model,family,cv_mae,rank
+ph,30,Linear,Linear,0.09913623173938384,11.0
+ph,30,Ridge,Linear,0.0978687167501913,7.0
+ph,30,Lasso,Linear,0.09578303833209607,3.0
+ph,30,Bayesian Ridge,Linear,0.09908316283557923,9.0
+ph,30,ARD,Linear,0.09780226407058894,6.0
+ph,30,Gradient Boosting,Boosting,0.1040979230524901,15.0
+ph,30,HistGradient Boosting,Boosting,0.0946783091592333,2.0
+ph,30,LightGBM,Boosting,0.09627860471511306,4.0
+ph,30,XGBoost,Boosting,0.09652506715038521,5.0
+ph,30,CatBoost,Boosting,0.09292325018384802,1.0
+ph,30,Random Forest,Bagging,0.1099096993864394,17.0
+ph,30,Extra Trees,Bagging,0.11041330833708057,19.0
+ph,30,Tree Bagging,Bagging,0.10209453482005897,14.0
+ph,30,LightGBM-RF,Bagging,0.10136389265942246,13.0
+ph,30,Random Patches,Bagging,0.10932741105540585,16.0
+ph,30,Huber,Others,0.09837949513743453,8.0
+ph,30,PLS,Others,0.0996565320816119,12.0
+ph,30,SVR,Others,0.09908482883952281,10.0
+ph,30,KNN,Others,0.11341818033596585,20.0
+ph,30,Decision Tree,Others,0.11021184440004096,18.0
+ph,60,Linear,Linear,0.1044785034792703,11.0
+ph,60,Ridge,Linear,0.10354438204838812,8.0
+ph,60,Lasso,Linear,0.10067914727347425,3.0
+ph,60,Bayesian Ridge,Linear,0.10445957814614691,9.0
+ph,60,ARD,Linear,0.10332136043776402,7.0
+ph,60,Gradient Boosting,Boosting,0.11004386779751744,15.0
+ph,60,HistGradient Boosting,Boosting,0.10033213664337692,2.0
+ph,60,LightGBM,Boosting,0.1013813043576113,4.0
+ph,60,XGBoost,Boosting,0.1013978453595492,5.0
+ph,60,CatBoost,Boosting,0.09654088572481634,1.0
+ph,60,Random Forest,Bagging,0.12143196568624931,19.0
+ph,60,Extra Trees,Bagging,0.1207090040385481,18.0
+ph,60,Tree Bagging,Bagging,0.108464085190396,14.0
+ph,60,LightGBM-RF,Bagging,0.1073436740904311,13.0
+ph,60,Random Patches,Bagging,0.1154841541719104,16.0
+ph,60,Huber,Others,0.10207884790718864,6.0
+ph,60,PLS,Others,0.10456615045820178,12.0
+ph,60,SVR,Others,0.10446005074837034,10.0
+ph,60,KNN,Others,0.12383323040844134,20.0
+ph,60,Decision Tree,Others,0.1164102575179164,17.0
+ph,90,Linear,Linear,0.1092844485501241,13.0
+ph,90,Ridge,Linear,0.10788853197902774,8.0
+ph,90,Lasso,Linear,0.10472993169367685,5.0
+ph,90,Bayesian Ridge,Linear,0.10920304534477614,12.0
+ph,90,ARD,Linear,0.1080158195858983,9.0
+ph,90,Gradient Boosting,Boosting,0.11135084497342705,15.0
+ph,90,HistGradient Boosting,Boosting,0.10155867619054525,2.0
+ph,90,LightGBM,Boosting,0.10262371307398399,3.0
+ph,90,XGBoost,Boosting,0.10342514673929389,4.0
+ph,90,CatBoost,Boosting,0.09822626742273399,1.0
+ph,90,Random Forest,Bagging,0.11737632751709264,17.0
+ph,90,Extra Trees,Bagging,0.1205279493302515,19.0
+ph,90,Tree Bagging,Bagging,0.10964110997743375,14.0
+ph,90,LightGBM-RF,Bagging,0.10897695309159407,10.0
+ph,90,Random Patches,Bagging,0.11567092355982948,16.0
+ph,90,Huber,Others,0.10503680431817623,6.0
+ph,90,PLS,Others,0.10782451533749886,7.0
+ph,90,SVR,Others,0.1091986753176387,11.0
+ph,90,KNN,Others,0.12712285111851537,20.0
+ph,90,Decision Tree,Others,0.1194362412077676,18.0
+turbidity,30,Linear,Linear,2.3146120723381682,8.0
+turbidity,30,Ridge,Linear,2.295326527338915,3.0
+turbidity,30,Lasso,Linear,2.27868528837012,1.0
+turbidity,30,Bayesian Ridge,Linear,2.3138100419316374,6.0
+turbidity,30,ARD,Linear,2.308888269565502,4.0
+turbidity,30,Gradient Boosting,Boosting,2.518543441267942,17.0
+turbidity,30,HistGradient Boosting,Boosting,2.481696485225167,14.0
+turbidity,30,LightGBM,Boosting,2.439111081637552,11.0
+turbidity,30,XGBoost,Boosting,2.4267124638674016,9.0
+turbidity,30,CatBoost,Boosting,2.4274121770984283,10.0
+turbidity,30,Random Forest,Bagging,2.5335267321475055,18.0
+turbidity,30,Extra Trees,Bagging,2.4461448637067766,12.0
+turbidity,30,Tree Bagging,Bagging,2.518022986130232,16.0
+turbidity,30,LightGBM-RF,Bagging,2.4671870353366123,13.0
+turbidity,30,Random Patches,Bagging,2.4889737881485106,15.0
+turbidity,30,Huber,Others,2.29112715039938,2.0
+turbidity,30,PLS,Others,2.3139215316896684,7.0
+turbidity,30,SVR,Others,2.312522316303198,5.0
+turbidity,30,KNN,Others,2.598206279308791,20.0
+turbidity,30,Decision Tree,Others,2.5387111537511724,19.0
+turbidity,60,Linear,Linear,2.4958070847016605,4.0
+turbidity,60,Ridge,Linear,2.502264078298353,7.0
+turbidity,60,Lasso,Linear,2.458550210226441,2.0
+turbidity,60,Bayesian Ridge,Linear,2.4963063389852285,5.0
+turbidity,60,ARD,Linear,2.4932995964577738,3.0
+turbidity,60,Gradient Boosting,Boosting,2.683647266277616,16.0
+turbidity,60,HistGradient Boosting,Boosting,2.61167621595527,12.0
+turbidity,60,LightGBM,Boosting,2.595032473334795,10.0
+turbidity,60,XGBoost,Boosting,2.602972237050872,11.0
+turbidity,60,CatBoost,Boosting,2.556111338736568,9.0
+turbidity,60,Random Forest,Bagging,2.7376200118349665,17.0
+turbidity,60,Extra Trees,Bagging,2.636094419787831,13.0
+turbidity,60,Tree Bagging,Bagging,2.7814633975655565,18.0
+turbidity,60,LightGBM-RF,Bagging,2.64538133856966,14.0
+turbidity,60,Random Patches,Bagging,2.6668021989086808,15.0
+turbidity,60,Huber,Others,2.430279278916716,1.0
+turbidity,60,PLS,Others,2.511415395502992,8.0
+turbidity,60,SVR,Others,2.497699708615176,6.0
+turbidity,60,KNN,Others,2.8167833376723697,19.0
+turbidity,60,Decision Tree,Others,2.8340778572151266,20.0
+turbidity,90,Linear,Linear,2.6850353073142306,6.0
+turbidity,90,Ridge,Linear,2.6663331203339715,3.0
+turbidity,90,Lasso,Linear,2.6021348000410716,2.0
+turbidity,90,Bayesian Ridge,Linear,2.68550943433299,7.0
+turbidity,90,ARD,Linear,2.6714569855708112,5.0
+turbidity,90,Gradient Boosting,Boosting,2.739658896090024,15.0
+turbidity,90,HistGradient Boosting,Boosting,2.7235222456588475,11.0
+turbidity,90,LightGBM,Boosting,2.708004876305349,9.0
+turbidity,90,XGBoost,Boosting,2.7371998926595555,14.0
+turbidity,90,CatBoost,Boosting,2.6666707886572545,4.0
+turbidity,90,Random Forest,Bagging,2.824340727989604,17.0
+turbidity,90,Extra Trees,Bagging,2.720464477260427,10.0
+turbidity,90,Tree Bagging,Bagging,2.9758453622067376,19.0
+turbidity,90,LightGBM-RF,Bagging,2.795657062729433,16.0
+turbidity,90,Random Patches,Bagging,2.7358632090533175,13.0
+turbidity,90,Huber,Others,2.5402078231935117,1.0
+turbidity,90,PLS,Others,2.7286325358140098,12.0
+turbidity,90,SVR,Others,2.6878640669156355,8.0
+turbidity,90,KNN,Others,2.885435645574073,18.0
+turbidity,90,Decision Tree,Others,2.9979487234509796,20.0
+water_temp,30,Linear,Linear,0.16074978982928137,19.0
+water_temp,30,Ridge,Linear,0.15657972328689926,15.0
+water_temp,30,Lasso,Linear,0.15475648366433561,14.0
+water_temp,30,Bayesian Ridge,Linear,0.16062379232526156,18.0
+water_temp,30,ARD,Linear,0.16030840355357623,16.0
+water_temp,30,Gradient Boosting,Boosting,0.13462783173561918,5.0
+water_temp,30,HistGradient Boosting,Boosting,0.13716317316820936,10.0
+water_temp,30,LightGBM,Boosting,0.13597446946610595,9.0
+water_temp,30,XGBoost,Boosting,0.13538020818403243,8.0
+water_temp,30,CatBoost,Boosting,0.1329813601873604,2.0
+water_temp,30,Random Forest,Bagging,0.13267141317101336,1.0
+water_temp,30,Extra Trees,Bagging,0.13532510292653802,7.0
+water_temp,30,Tree Bagging,Bagging,0.1338711281132409,4.0
+water_temp,30,LightGBM-RF,Bagging,0.1347805100318111,6.0
+water_temp,30,Random Patches,Bagging,0.13350321359571024,3.0
+water_temp,30,Huber,Others,0.14272616230820215,12.0
+water_temp,30,PLS,Others,0.16624329115437356,20.0
+water_temp,30,SVR,Others,0.16059571117925905,17.0
+water_temp,30,KNN,Others,0.13968779084745334,11.0
+water_temp,30,Decision Tree,Others,0.14302924976055945,13.0
+water_temp,60,Linear,Linear,0.23523566081297917,19.0
+water_temp,60,Ridge,Linear,0.23110051925439865,15.0
+water_temp,60,Lasso,Linear,0.23042067565066846,14.0
+water_temp,60,Bayesian Ridge,Linear,0.235033181546931,17.0
+water_temp,60,ARD,Linear,0.23482756576571315,16.0
+water_temp,60,Gradient Boosting,Boosting,0.20369722387142097,6.0
+water_temp,60,HistGradient Boosting,Boosting,0.20513078956774758,8.0
+water_temp,60,LightGBM,Boosting,0.20190851377164967,3.0
+water_temp,60,XGBoost,Boosting,0.2023148717325469,4.0
+water_temp,60,CatBoost,Boosting,0.2065471625069583,9.0
+water_temp,60,Random Forest,Bagging,0.20067390810219207,2.0
+water_temp,60,Extra Trees,Bagging,0.20373101106830105,7.0
+water_temp,60,Tree Bagging,Bagging,0.21350716136877948,11.0
+water_temp,60,LightGBM-RF,Bagging,0.20909234668966378,10.0
+water_temp,60,Random Patches,Bagging,0.19546384817518217,1.0
+water_temp,60,Huber,Others,0.21718281158543618,12.0
+water_temp,60,PLS,Others,0.23742372494307507,20.0
+water_temp,60,SVR,Others,0.23507604917554206,18.0
+water_temp,60,KNN,Others,0.2028800137550181,5.0
+water_temp,60,Decision Tree,Others,0.2244024647602254,13.0
+water_temp,90,Linear,Linear,0.313389647254049,18.0
+water_temp,90,Ridge,Linear,0.30884231414547697,14.0
+water_temp,90,Lasso,Linear,0.30855813798257037,13.0
+water_temp,90,Bayesian Ridge,Linear,0.31310950490082073,15.0
+water_temp,90,ARD,Linear,0.31335062819615855,17.0
+water_temp,90,Gradient Boosting,Boosting,0.2710866006505614,5.0
+water_temp,90,HistGradient Boosting,Boosting,0.2808391356450958,10.0
+water_temp,90,LightGBM,Boosting,0.27708182843108425,8.0
+water_temp,90,XGBoost,Boosting,0.2737173244490429,6.0
+water_temp,90,CatBoost,Boosting,0.27623324162053187,7.0
+water_temp,90,Random Forest,Bagging,0.26784967567634904,4.0
+water_temp,90,Extra Trees,Bagging,0.26655103656411816,3.0
+water_temp,90,Tree Bagging,Bagging,0.27949252437797173,9.0
+water_temp,90,LightGBM-RF,Bagging,0.2855754306380782,11.0
+water_temp,90,Random Patches,Bagging,0.2652197767466901,2.0
+water_temp,90,Huber,Others,0.29300672873874667,12.0
+water_temp,90,PLS,Others,0.3143119052469918,19.0
+water_temp,90,SVR,Others,0.3132096489380673,16.0
+water_temp,90,KNN,Others,0.26368367874334425,1.0
+water_temp,90,Decision Tree,Others,0.32588675949413687,20.0
