@@ -24,10 +24,38 @@ Kami mengembangkan modul *predictive monitoring* berbasis *classical machine lea
 
 - **Data Sensor IoT Kolam Lele**: berasal dari sistem pemantauan kolam lele Fiscycle ([Kolam Ponorogo](https://kolamponorogo.netlify.app/) dan [Papan Pemuka Semua Kolam](https://papanpemukasemuakolam.netlify.app/#)) dengan interval pencatatan nominal 3 menit (periode Agustus–Oktober 2026) yang mencakup `ph`, `water_temp`, dan `turbidity`.
 - **Data Cuaca Historis**: berasal dari [Open-Meteo](https://open-meteo.com/) dengan variabel per jam (`air_temperature`, `relative_humidity`, `precipitation`, `solar_radiation`, `wind_speed`) yang dipasangkan ke waktu origin IoT menggunakan *backward as-of merge*.
-- **Dataset Kerja (`eksperimen_fiscycle/data_final.csv`)**: memuat **20.316 origin** dan **45 kolom** yang terbagi secara kronologis menjadi:
+- **Dataset Kerja (`data/data_final.csv`)**: memuat **20.316 origin** dan **45 kolom** yang terbagi secara kronologis menjadi:
   - **Train**: 16.731 origin (143.120 pasangan evaluasi) — `22 Agu 2026 18:17:48` s.d. `13 Okt 2026 14:06:22` WIB.
   - **Validation**: 3.585 origin (31.668 pasangan evaluasi) — `13 Okt 2026 14:09:23` s.d. `21 Okt 2026 04:44:46` WIB.
   - **Locked Test**: disimpan terpisah untuk evaluasi akhir setelah konfigurasi model dibekukan.
+
+---
+
+## Struktur Repositori
+
+```text
+fp-ml/
+├── data/
+│   └── data_final.csv
+├── notebooks/
+│   ├── 00_Landasan_Data.ipynb
+│   ├── 01_EDA.ipynb
+│   ├── E01_Baseline_Forecasting.ipynb
+│   ├── E02_Lag_Based_Forecasting.ipynb
+│   ├── E03_Advanced_Feature_Engineering.ipynb
+│   ├── E04_Individual_Model_Optimization.ipynb
+│   └── E05_Hybrid_Ensemble_Modelling.ipynb
+├── scripts/
+│   └── prepare_e05_inner.py
+├── results/
+│   ├── benchmark_details.csv
+│   ├── reference_iot_only_metrics.csv
+│   └── reference_iot_only_predictions.csv
+├── EXPERIMENTS.md
+├── PROJECT_STATE.md
+├── README.md
+└── requirements.txt
+```
 
 ---
 

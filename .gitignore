@@ -3,8 +3,7 @@ __pycache__/
 .venv/
 .env
 /dataset/
-/data/
-/results/
-/eksperimen_fiscycle/hasil/*
-!/eksperimen_fiscycle/hasil/reference_iot_only_predictions.csv
-!/eksperimen_fiscycle/hasil/reference_iot_only_metrics.csv
+/results/*
+!/results/reference_iot_only_predictions.csv
+!/results/reference_iot_only_metrics.csv
+!/results/benchmark_details.csv

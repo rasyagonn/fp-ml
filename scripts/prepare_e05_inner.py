@@ -10,7 +10,10 @@ from tempfile import TemporaryDirectory
 import pandas as pd
 
 
-PACKAGE = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
+NOTEBOOKS_DIR = ROOT / "notebooks"
+DATA_PATH = ROOT / "data" / "data_final.csv"
+RESULTS_DIR = ROOT / "results"
 NOTEBOOKS = [
     "E01_Baseline_Forecasting.ipynb",
     "E02_Lag_Based_Forecasting.ipynb",
@@ -25,7 +28,7 @@ def run_notebooks(work_dir, replacements=None):
     environment = os.environ.copy()
     environment.update(MPLBACKEND="Agg", PYTHONUTF8="1")
     for notebook in NOTEBOOKS:
-        cells = json.loads((PACKAGE / notebook).read_bytes())["cells"]
+        cells = json.loads((NOTEBOOKS_DIR / notebook).read_bytes())["cells"]
         source = "\n\n".join("".join(cell["source"]) for cell in cells if cell["cell_type"] == "code")
         # Magic Jupyter ini hanya mengatur cara grafik ditampilkan.
         source = source.replace("%matplotlib inline", "")
@@ -43,7 +46,7 @@ def run_notebooks(work_dir, replacements=None):
 
 
 def prepare_inner_predictions():
-    data = pd.read_csv(PACKAGE / "data_final.csv")
+    data = pd.read_csv(DATA_PATH)
     assert set(data["split"]) == {"train", "validation"}
     inner_data = data.loc[data["split"].eq("train")].copy()
     origins = pd.to_datetime(inner_data["timestamp"])
@@ -73,15 +76,16 @@ def prepare_inner_predictions():
     }
     with TemporaryDirectory(prefix="fiscycle_e05_inner_") as folder:
         work_dir = Path(folder)
-        (work_dir / "hasil").mkdir()
-        inner_data.to_csv(work_dir / "data_final.csv", index=False)
+        (work_dir / "data").mkdir()
+        (work_dir / "results").mkdir()
+        inner_data.to_csv(work_dir / "data" / "data_final.csv", index=False)
         run_notebooks(work_dir, replacements)
 
         parts = []
         reference = None
         for number in range(1, 5):
             experiment = f"E{number:02d}"
-            predictions = pd.read_csv(work_dir / "hasil" / f"{experiment}_predictions.csv")
+            predictions = pd.read_csv(work_dir / "results" / f"{experiment}_predictions.csv")
             assert predictions["experiment"].eq(experiment).all()
             assert predictions["split"].eq("validation").all()
             assert len(predictions) == pair_count and not predictions.duplicated(KEYS).any()
@@ -93,7 +97,7 @@ def prepare_inner_predictions():
             predictions["split"] = "inner_validation"
             parts.append(predictions)
 
-    output = PACKAGE / "hasil" / "E05_inner_predictions.csv"
+    output = RESULTS_DIR / "E05_inner_predictions.csv"
     output.parent.mkdir(exist_ok=True)
     pd.concat(parts, ignore_index=True).to_csv(output, index=False)
     print(f"Prediksi inner-validation disimpan di {output}")
