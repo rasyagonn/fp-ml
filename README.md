@@ -1,33 +1,53 @@
 # FP ML | Fiscycle
 
-Forecasting pH, suhu air, dan kekeruhan kolam pada horizon 30, 60, dan 90 menit. Repo ini menyediakan paket acuan untuk mengembangkan subeksperimen E01–E05 pada pasangan data yang sama.
+**Fiscycle** adalah proyek tugas akhir mata kuliah Machine Learning untuk melakukan *multi-horizon time-series forecasting* kualitas air kolam budidaya lele berbasis data sensor IoT dan data meteorologi historis. Model memprediksi tiga parameter utama (**pH**, **suhu air**, dan **kekeruhan/turbidity**) pada tiga horizon waktu (**30**, **60**, dan **90 menit** ke depan) sebagai sembilan tugas regresi terarah (*supervised regression*).
 
-## Mulai t
+---
 
-Gunakan Python 3.13 dan pasang dependensi dari [requirements.txt](requirements.txt). Buka folder eksperimen_fiscycle sebagai folder kerja kernel Jupyter atau VS Code. Jalankan notebook secara berurutan agar E04 mendapat fitur E02/E03 dan E05 mendapat prediksi semua eksperimen.
+## Permasalahan dan Penyelesaian
 
-1. [00 Landasan data](eksperimen_fiscycle/00_Landasan_Data.ipynb) memeriksa snapshot bersama.
-2. [E01 Baseline](eksperimen_fiscycle/E01_Baseline_Forecasting.ipynb) melatih Linear Regression dengan delapan fitur asli IoT dan cuaca.
-3. [E02 Lag](eksperimen_fiscycle/E02_Lag_Based_Forecasting.ipynb) menambahkan lag sensor.
-4. [E03 Feature engineering](eksperimen_fiscycle/E03_Advanced_Feature_Engineering.ipynb) menambahkan ringkasan sensor, selisih suhu, dan siklus jam.
-5. [E04 Model individual](eksperimen_fiscycle/E04_Individual_Model_Optimization.ipynb) memilih model dari blok internal train.
-6. [E05 Ensemble](eksperimen_fiscycle/E05_Hybrid_Ensemble_Modelling.ipynb) menggabungkan prediksi serta membandingkan seluruh eksperimen pada validation.
+### Permasalahan
+Sistem pemantauan kualitas air kolam lele berbasis IoT sebelumnya hanya bersifat **reaktif**—hanya menampilkan kondisi air saat ini tanpa kemampuan memperkirakan perubahan kualitas air dalam waktu dekat. Padahal, fluktuasi pH, suhu air, dan kekeruhan dapat memengaruhi kesehatan ikan secara cepat jika tidak diantisipasi lebih awal.
 
-[EDA](eda.ipynb) bisa dijalankan dari root repo untuk melihat pola IoT dan cuaca pada train. Keputusan data dan progres eksperimen tercatat di [PROJECT_STATE.md](PROJECT_STATE.md).
+### Penyelesaian
+Kami mengembangkan modul *predictive monitoring* berbasis *classical machine learning* pada data time-series multivariat dengan pendekatan eksperimental bertahap (**E01–E05**) pada dataset, pembagian waktu (*chronological split* 70% train / 15% validation / 15% locked test), dan pasangan evaluasi yang seragam:
 
-## Data dan evaluasi
+1. **E01 — Baseline Machine Learning**: `LinearRegression` dengan 8 fitur asli (3 IoT + 5 cuaca) sebagai tolok ukur awal.
+2. **E02 — Lag-Based Forecasting**: mengevaluasi kontribusi fitur lag historis eksplisit secara independen.
+3. **E03 — Advanced Feature Engineering**: mengevaluasi fitur rekayasa lanjutan (*rolling statistics*, deviasi lokal, *rate of change*, interaksi cuaca–air, akumulasi cuaca, dan siklus waktu) secara independen dari E02.
+4. **E04 — Individual Model Optimization**: menggabungkan fitur terpilih E02 + E03 + fitur asli, melakukan *benchmarking* 20 algoritma klasik (Linear, Bagging, Boosting, Others), dan memilih serta mengoptimasi model terbaik.
+5. **E05 — Ensemble Forecasting Optimization**: menggabungkan prediksi model-model terbaik (E02, E03, E04, serta perwakilan keluarga algoritma) untuk menguji peningkatan akurasi prakiraan.
 
-[data_final.csv](eksperimen_fiscycle/data_final.csv) memuat 20.316 origin dan 45 kolom. Kolom split dan eligible_* menyimpan pembagian serta pasangan per target dan horizon.
+---
 
-| Split | Periode WIB, 2026 | Origin | Pasangan |
-|---|---|---:|---:|
-| Train | 22 Agu 18:17:48 – 13 Okt 14:06:22 | 16.731 | 143.120 |
-| Validation | 13 Okt 14:09:23 – 21 Okt 04:44:46 | 3.585 | 31.668 |
+## Data dan Asal Usulnya
 
-Locked test disimpan oleh pengelola data untuk evaluasi final. Fitur cuaca berasal dari Open-Meteo historis dan dipasangkan ke waktu IoT dengan backward as-of. Unit kekeruhan mengikuti logger. Detail protokol tercatat di [EXPERIMENTS.md](EXPERIMENTS.md).
+- **Data Sensor IoT Kolam Lele**: berasal dari sistem pemantauan kolam lele Fiscycle ([Kolam Ponorogo](https://kolamponorogo.netlify.app/) dan [Papan Pemuka Semua Kolam](https://papanpemukasemuakolam.netlify.app/#)) dengan interval pencatatan nominal 3 menit (periode Agustus–Oktober 2026) yang mencakup `ph`, `water_temp`, dan `turbidity`.
+- **Data Cuaca Historis**: berasal dari [Open-Meteo](https://open-meteo.com/) dengan variabel per jam (`air_temperature`, `relative_humidity`, `precipitation`, `solar_radiation`, `wind_speed`) yang dipasangkan ke waktu origin IoT menggunakan *backward as-of merge*.
+- **Dataset Kerja (`eksperimen_fiscycle/data_final.csv`)**: memuat **20.316 origin** dan **45 kolom** yang terbagi secara kronologis menjadi:
+  - **Train**: 16.731 origin (143.120 pasangan evaluasi) — `22 Agu 2026 18:17:48` s.d. `13 Okt 2026 14:06:22` WIB.
+  - **Validation**: 3.585 origin (31.668 pasangan evaluasi) — `13 Okt 2026 14:09:23` s.d. `21 Okt 2026 04:44:46` WIB.
+  - **Locked Test**: disimpan terpisah untuk evaluasi akhir setelah konfigurasi model dibekukan.
 
-## Kerja tim
+---
 
-Buat branch dan notebook tersendiri untuk setiap subeksperimen. Gunakan snapshot, split, dan pasangan yang sama agar skor bisa dibandingkan. Pilih konfigurasi dari train dan validation sesuai protokol. Cantumkan perbedaan fitur atau model serta MAE, RMSE, R², dan N di pull request.
+## Identitas Tim
 
-Folder hasil/ menerima output dari notebook. Dua CSV acuan IoT saja di folder itu dipakai E05. Prediksi, fitur turunan, dan metrik yang dihasilkan ulang diabaikan Git.
+| No | Nama | NRP | Pembagian Skenario |
+|---:|---|---|---|
+| 1 | Vincent Valentino | `5054251016` | **E04** — Individual Model Optimization |
+| 2 | Sandi Suryo | `5054251020` | **E03** — Advanced Feature Engineering |
+| 3 | Muhammad Fardan Hafidz | `5054251021` | **E05** — Ensemble Forecasting Optimization |
+| 4 | Rasya Gonawir | `5054251032` | **E01** — Baseline Machine Learning |
+| 5 | Maulana Ryhs Pradana | `5054251041` | **E02** — Lag-Based Forecasting |
+
+---
+
+## Referensi
+
+- **Credit Paper**: *(Link dan sitasi paper menyusul)*
+- **Asal Dataset IoT**:
+  - [Kolam Ponorogo](https://kolamponorogo.netlify.app)
+  - [Papan Pemuka Semua Kolam](https://papanpemukasemuakolam.netlify.app)
+- **Asal Dataset Cuaca**:
+  - [Open-Meteo Historical Weather API](https://open-meteo.com/)
