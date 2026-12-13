@@ -88,6 +88,13 @@ Path relatif terhadap folder proyek. Semua hash dihitung dengan SHA-256.
 - Seleksi di inner-validation memilih E05.4 untuk kesembilan tugas. Pada validation utama, E05.4 menurunkan MAE makro 22,08% terhadap E01, sementara E04 menurunkannya 22,70%. E05.4 mengungguli E04 pada tiga horizon pH. E04 unggul pada semua horizon suhu dan kekeruhan. E05.2 menjadi ensemble bobot sama terbaik dengan penurunan 21,88% terhadap E01.
 - Eksekusi memakai Python 3.13.3, pandas 3.1.0, NumPy 2.5.4, scikit-learn 1.9.1, CatBoost 1.2.10, dan Optuna 5.0.0. `requirements.txt` mematok Optuna 5.1.0.
 
+## Pemisahan fitur E03 | 13 Desember 2026
+
+- E03 mengeluarkan sembilan selisih ke bacaan sensor 15, 30, dan 60 menit sebelumnya untuk mempertegas desain eksperimen. Ekspor terbaru berisi 31 fitur turunan. Nilai dari semua fitur yang dipertahankan cocok dengan ekspor sebelumnya. Linear Regression E03 memakai 39 fitur termasuk delapan fitur asli.
+- Seluruh cell E03 dijalankan ulang dan menghasilkan 31.668 prediksi validation pada pasangan E01 yang identik. MAE, RMSE, dan R² dihitung ulang dari prediksi. Penurunan MAE makro terhadap E01 sebesar 15,77% dan MAE membaik pada sembilan tugas.
+- Handoff E04 terverifikasi memiliki 61 fitur unik, gabungan 8 fitur asli, 22 lag E02, dan 31 fitur E03. Kedua ekspor cocok dengan 20.316 timestamp development.
+- **Status hasil E04 dan E05 terdahulu: stale untuk konfigurasi E03 ini.** Run E04 yang dijeda dan hasil E04/E05 yang sudah tersimpan memakai representasi fitur E03 sebelumnya. Angka historis tersebut tetap berguna sebagai riwayat konfigurasi masing-masing. Test tetap terkunci.
+
 ## Open questions
 
 - Sumber logger asli, arti kode sensor, satuan dan kalibrasi turbidity, dan batas ukur belum dikonfirmasi. Flag untuk bacaan 0/100, lonjakan, serta rentetan nilai tidak mengubah label sensor secara otomatis.
