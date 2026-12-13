@@ -2,7 +2,7 @@
 
 Forecasting pH, suhu air, dan kekeruhan kolam pada horizon 30, 60, dan 90 menit. Repo ini menyediakan paket acuan untuk mengembangkan subeksperimen E01–E05 pada pasangan data yang sama.
 
-## Mulai
+## Mulai t
 
 Gunakan Python 3.13 dan pasang dependensi dari [requirements.txt](requirements.txt). Buka folder eksperimen_fiscycle sebagai folder kerja kernel Jupyter atau VS Code. Jalankan notebook secara berurutan agar E04 mendapat fitur E02/E03 dan E05 mendapat prediksi semua eksperimen.
 
