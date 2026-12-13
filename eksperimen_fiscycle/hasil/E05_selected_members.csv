@@ -1,0 +1,10 @@
+target_variable,horizon_minutes,member_1,member_2,n_inner_validation,e04_inner_model
+ph,30,E03,E04,3333,hist_gradient_boosting
+ph,60,E04,E03,3324,hist_gradient_boosting
+ph,90,E04,E03,3314,hist_gradient_boosting
+turbidity,30,E04,E02,3333,ridge_alpha_10
+turbidity,60,E02,E03,3324,hist_gradient_boosting
+turbidity,90,E02,E03,3314,hist_gradient_boosting
+water_temp,30,E01,E04,3333,hist_gradient_boosting
+water_temp,60,E01,E02,3324,ridge_alpha_1
+water_temp,90,E01,E02,3314,ridge_alpha_1

@@ -1,0 +1,10 @@
+target_variable,horizon_minutes,selected_model,inner_mae
+ph,30,ridge_alpha_10,0.10825442437401608
+ph,60,hist_gradient_boosting,0.10984674197034908
+ph,90,hist_gradient_boosting,0.11754561153810394
+turbidity,30,ridge_alpha_10,2.3973910870316235
+turbidity,60,ridge_alpha_10,2.71532858120378
+turbidity,90,ridge_alpha_10,2.9822134814162817
+water_temp,30,hist_gradient_boosting,0.17624034980774617
+water_temp,60,hist_gradient_boosting,0.25811624299488023
+water_temp,90,hist_gradient_boosting,0.34061085178488054
