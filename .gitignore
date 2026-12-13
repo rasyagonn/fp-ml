@@ -2,7 +2,6 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .env
-/dataset/
 /results/*
 !/results/reference_iot_only_predictions.csv
 !/results/reference_iot_only_metrics.csv
