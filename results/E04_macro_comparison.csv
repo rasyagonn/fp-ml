@@ -1,0 +1,27 @@
+experiment,model,macro_mae_reduction_pct,n_tasks
+E04,CatBoost_tuned,22.89321875647513,9
+E04,CatBoost_cv_selected,22.89321875647513,9
+E04,CatBoost_untuned,22.51534152569159,9
+E04,HistGradient Boosting_untuned,21.41400148614948,9
+E04,LightGBM_untuned,20.807023457859895,9
+E04,XGBoost_untuned,20.306653252919737,9
+E04,Huber_untuned,20.023320708392145,9
+E04,Lasso_untuned,19.43248841440566,9
+E02,linear_regression_selected_lags,19.06877813497206,9
+E04,Tree Bagging_untuned,18.69829009385629,9
+E04,PLS_untuned,18.362827612785487,9
+E04,Ridge_untuned,17.981294597608507,9
+E04,ARD_untuned,17.827650332040808,9
+E04,Bayesian Ridge_untuned,17.665644884656544,9
+E04,SVR_untuned,17.211823784719904,9
+E04,combined_linear_absolute,16.998448945392198,9
+E04,Linear_untuned,16.898870714115095,9
+E04,LightGBM-RF_untuned,16.58764465461026,9
+E03,linear_regression_advanced,15.767470727343035,9
+E04,Gradient Boosting_untuned,15.636030468942632,9
+E04,Extra Trees_untuned,13.996509559093887,9
+E04,Random Patches_untuned,13.958087095492026,9
+E04,Random Forest_untuned,11.92460667652309,9
+E04,Decision Tree_untuned,9.936502389808972,9
+E04,KNN_untuned,4.497421034386378,9
+E01,linear_regression,0.0,9

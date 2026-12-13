@@ -1,0 +1,21 @@
+model,family,mean_rank,wins,overall_rank
+CatBoost,Boosting,1.3333333333333333,8,1
+HistGradient Boosting,Boosting,2.5555555555555554,0,2
+LightGBM,Boosting,3.3333333333333335,1,3
+XGBoost,Boosting,4.0,0,4
+Tree Bagging,Bagging,5.222222222222222,0,5
+LightGBM-RF,Bagging,7.444444444444445,0,6
+Lasso,Linear,8.333333333333334,0,7
+Gradient Boosting,Boosting,9.444444444444445,0,8
+Extra Trees,Bagging,9.666666666666666,0,9
+Huber,Others,10.444444444444445,0,10
+Random Patches,Bagging,10.555555555555555,0,11
+PLS,Others,10.88888888888889,0,12
+ARD,Linear,13.0,0,13
+Random Forest,Bagging,13.11111111111111,0,14
+Ridge,Linear,14.222222222222221,0,15
+Bayesian Ridge,Linear,15.666666666666666,0,16
+Decision Tree,Others,16.444444444444443,0,17
+SVR,Others,17.444444444444443,0,18
+KNN,Others,18.11111111111111,0,19
+Linear,Linear,18.77777777777778,0,20

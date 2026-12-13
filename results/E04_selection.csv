@@ -1,0 +1,10 @@
+target_variable,horizon_minutes,winner_model,default_cv_mae,tuned_cv_mae,selected_model_id,best_params,selection_basis
+ph,30,CatBoost,0.08586249817414869,0.08471867779380082,CatBoost_tuned,"{""iterations"": 292, ""learning_rate"": 0.06170596747817884, ""depth"": 5, ""l2_leaf_reg"": 16.337693083774504}",conditional_train_CV_only
+ph,60,CatBoost,0.08951159606959892,0.08770664995853865,CatBoost_tuned,"{""iterations"": 211, ""learning_rate"": 0.08166118011791393, ""depth"": 4, ""l2_leaf_reg"": 5.234423960787052}",conditional_train_CV_only
+ph,90,CatBoost,0.09145443924169383,0.08911907950646523,CatBoost_tuned,"{""iterations"": 308, ""learning_rate"": 0.036702348655927364, ""depth"": 6, ""l2_leaf_reg"": 4.871340217836751}",conditional_train_CV_only
+water_temp,30,CatBoost,0.10577812070358195,0.10386408461666208,CatBoost_tuned,"{""iterations"": 233, ""learning_rate"": 0.020056283756886797, ""depth"": 7, ""l2_leaf_reg"": 1.060359519481837}",conditional_train_CV_only
+water_temp,60,CatBoost,0.12688448807339614,0.12504715036151834,CatBoost_tuned,"{""iterations"": 304, ""learning_rate"": 0.02737609467545922, ""depth"": 5, ""l2_leaf_reg"": 11.998066066393317}",conditional_train_CV_only
+water_temp,90,CatBoost,0.1495246769485494,0.1453217234337713,CatBoost_tuned,"{""iterations"": 303, ""learning_rate"": 0.022540352563450803, ""depth"": 5, ""l2_leaf_reg"": 8.44564481767047}",conditional_train_CV_only
+turbidity,30,CatBoost,2.1244846547327447,2.1016857414850016,CatBoost_tuned,"{""iterations"": 252, ""learning_rate"": 0.04855752267383003, ""depth"": 5, ""l2_leaf_reg"": 7.996143227705294}",conditional_train_CV_only
+turbidity,60,CatBoost,2.1635045723865183,2.145387969679163,CatBoost_tuned,"{""iterations"": 240, ""learning_rate"": 0.07112422668158716, ""depth"": 4, ""l2_leaf_reg"": 22.692157391382217}",conditional_train_CV_only
+turbidity,90,CatBoost,2.2674302615019135,2.247011908562641,CatBoost_tuned,"{""iterations"": 240, ""learning_rate"": 0.07112422668158716, ""depth"": 4, ""l2_leaf_reg"": 22.692157391382217}",conditional_train_CV_only

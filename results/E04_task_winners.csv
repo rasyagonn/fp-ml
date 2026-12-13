@@ -1,0 +1,10 @@
+target_variable,horizon_minutes,model,family,cv_mae,rank
+ph,30,CatBoost,Boosting,0.08586249817414869,1.0
+ph,60,CatBoost,Boosting,0.08951159606959892,1.0
+ph,90,CatBoost,Boosting,0.09145443924169383,1.0
+turbidity,30,CatBoost,Boosting,2.1244846547327447,1.0
+turbidity,60,CatBoost,Boosting,2.1635045723865183,1.0
+turbidity,90,CatBoost,Boosting,2.2674302615019135,1.0
+water_temp,30,LightGBM,Boosting,0.10396046684036854,1.0
+water_temp,60,CatBoost,Boosting,0.12688448807339614,1.0
+water_temp,90,CatBoost,Boosting,0.1495246769485494,1.0

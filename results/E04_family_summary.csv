@@ -1,0 +1,5 @@
+family,model,mean_rank,wins,overall_rank
+Boosting,CatBoost,1.3333333333333333,8,1
+Bagging,Tree Bagging,5.222222222222222,0,5
+Linear,Lasso,8.333333333333334,0,7
+Others,Huber,10.444444444444445,0,10
