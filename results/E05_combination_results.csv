@@ -1,0 +1,100 @@
+experiment,split,target_variable,horizon_minutes,candidate_order,n_models,members,mae,n_samples,selected,rank
+E05.2,inner_validation,ph,30,1,2,CatBoost + Tree Bagging,0.09161340909235262,3333,False,4
+E05.2,inner_validation,ph,30,2,2,CatBoost + Lasso,0.09121837258931213,3333,True,1
+E05.2,inner_validation,ph,30,3,2,CatBoost + Huber,0.09172659906269033,3333,False,6
+E05.2,inner_validation,ph,30,4,2,Tree Bagging + Lasso,0.09321478409508656,3333,False,9
+E05.2,inner_validation,ph,30,5,2,Tree Bagging + Huber,0.09324676272735,3333,False,10
+E05.2,inner_validation,ph,30,6,2,Lasso + Huber,0.09386173199233191,3333,False,11
+E05.2,inner_validation,ph,30,7,3,CatBoost + Tree Bagging + Lasso,0.09141089738477658,3333,False,2
+E05.2,inner_validation,ph,30,8,3,CatBoost + Tree Bagging + Huber,0.09148782136550787,3333,False,3
+E05.2,inner_validation,ph,30,9,3,CatBoost + Lasso + Huber,0.0918120472745513,3333,False,7
+E05.2,inner_validation,ph,30,10,3,Tree Bagging + Lasso + Huber,0.09293282297694865,3333,False,8
+E05.2,inner_validation,ph,30,11,4,CatBoost + Tree Bagging + Lasso + Huber,0.09161641197687122,3333,False,5
+E05.2,inner_validation,turbidity,30,1,2,CatBoost + Tree Bagging,2.2526977981632372,3333,False,5
+E05.2,inner_validation,turbidity,30,2,2,CatBoost + Lasso,2.237122963779956,3333,False,2
+E05.2,inner_validation,turbidity,30,3,2,CatBoost + Huber,2.225036817091483,3333,True,1
+E05.2,inner_validation,turbidity,30,4,2,Tree Bagging + Lasso,2.3125703638590536,3333,False,11
+E05.2,inner_validation,turbidity,30,5,2,Tree Bagging + Huber,2.2810090689362803,3333,False,8
+E05.2,inner_validation,turbidity,30,6,2,Lasso + Huber,2.3022639362012636,3333,False,10
+E05.2,inner_validation,turbidity,30,7,3,CatBoost + Tree Bagging + Lasso,2.255211717082382,3333,False,7
+E05.2,inner_validation,turbidity,30,8,3,CatBoost + Tree Bagging + Huber,2.2420254552092675,3333,False,3
+E05.2,inner_validation,turbidity,30,9,3,CatBoost + Lasso + Huber,2.2432476781449306,3333,False,4
+E05.2,inner_validation,turbidity,30,10,3,Tree Bagging + Lasso + Huber,2.292715937193697,3333,False,9
+E05.2,inner_validation,turbidity,30,11,4,CatBoost + Tree Bagging + Lasso + Huber,2.252919457457199,3333,False,6
+E05.2,inner_validation,water_temp,30,1,2,CatBoost + Tree Bagging,0.11530187201274639,3333,False,2
+E05.2,inner_validation,water_temp,30,2,2,CatBoost + Lasso,0.11866787038037781,3333,False,9
+E05.2,inner_validation,water_temp,30,3,2,CatBoost + Huber,0.11559805282918387,3333,False,3
+E05.2,inner_validation,water_temp,30,4,2,Tree Bagging + Lasso,0.11909682713889005,3333,False,10
+E05.2,inner_validation,water_temp,30,5,2,Tree Bagging + Huber,0.11617465021287027,3333,False,4
+E05.2,inner_validation,water_temp,30,6,2,Lasso + Huber,0.12258760865517593,3333,False,11
+E05.2,inner_validation,water_temp,30,7,3,CatBoost + Tree Bagging + Lasso,0.11665435053306247,3333,False,6
+E05.2,inner_validation,water_temp,30,8,3,CatBoost + Tree Bagging + Huber,0.1150322988949092,3333,True,1
+E05.2,inner_validation,water_temp,30,9,3,CatBoost + Lasso + Huber,0.11823986760626545,3333,False,7
+E05.2,inner_validation,water_temp,30,10,3,Tree Bagging + Lasso + Huber,0.11835923661824252,3333,False,8
+E05.2,inner_validation,water_temp,30,11,4,CatBoost + Tree Bagging + Lasso + Huber,0.11665356079842065,3333,False,5
+E05.2,inner_validation,ph,60,1,2,CatBoost + Tree Bagging,0.09452822128877487,3324,False,3
+E05.2,inner_validation,ph,60,2,2,CatBoost + Lasso,0.09458271391107724,3324,False,5
+E05.2,inner_validation,ph,60,3,2,CatBoost + Huber,0.09494751099111533,3324,False,6
+E05.2,inner_validation,ph,60,4,2,Tree Bagging + Lasso,0.09634107364936609,3324,False,10
+E05.2,inner_validation,ph,60,5,2,Tree Bagging + Huber,0.09590739741384105,3324,False,9
+E05.2,inner_validation,ph,60,6,2,Lasso + Huber,0.09704571854138315,3324,False,11
+E05.2,inner_validation,ph,60,7,3,CatBoost + Tree Bagging + Lasso,0.0944597484574888,3324,False,2
+E05.2,inner_validation,ph,60,8,3,CatBoost + Tree Bagging + Huber,0.09441225214879588,3324,True,1
+E05.2,inner_validation,ph,60,9,3,CatBoost + Lasso + Huber,0.09497632421325003,3324,False,7
+E05.2,inner_validation,ph,60,10,3,Tree Bagging + Lasso + Huber,0.09576565246022418,3324,False,8
+E05.2,inner_validation,ph,60,11,4,CatBoost + Tree Bagging + Lasso + Huber,0.09455638470552413,3324,False,4
+E05.2,inner_validation,turbidity,60,1,2,CatBoost + Tree Bagging,2.3791762509919048,3324,False,2
+E05.2,inner_validation,turbidity,60,2,2,CatBoost + Lasso,2.412407021833005,3324,False,4
+E05.2,inner_validation,turbidity,60,3,2,CatBoost + Huber,2.3712984338284078,3324,True,1
+E05.2,inner_validation,turbidity,60,4,2,Tree Bagging + Lasso,2.535630300790496,3324,False,11
+E05.2,inner_validation,turbidity,60,5,2,Tree Bagging + Huber,2.4678678220783707,3324,False,8
+E05.2,inner_validation,turbidity,60,6,2,Lasso + Huber,2.5326140399865746,3324,False,10
+E05.2,inner_validation,turbidity,60,7,3,CatBoost + Tree Bagging + Lasso,2.427799521791251,3324,False,6
+E05.2,inner_validation,turbidity,60,8,3,CatBoost + Tree Bagging + Huber,2.3916496892049204,3324,False,3
+E05.2,inner_validation,turbidity,60,9,3,CatBoost + Lasso + Huber,2.4245995292901052,3324,False,5
+E05.2,inner_validation,turbidity,60,10,3,Tree Bagging + Lasso + Huber,2.500527049857393,3324,False,9
+E05.2,inner_validation,turbidity,60,11,4,CatBoost + Tree Bagging + Lasso + Huber,2.429433720762061,3324,False,7
+E05.2,inner_validation,water_temp,60,1,2,CatBoost + Tree Bagging,0.14202659367306705,3324,False,2
+E05.2,inner_validation,water_temp,60,2,2,CatBoost + Lasso,0.15008971196134446,3324,False,8
+E05.2,inner_validation,water_temp,60,3,2,CatBoost + Huber,0.14444741150556997,3324,False,4
+E05.2,inner_validation,water_temp,60,4,2,Tree Bagging + Lasso,0.1503759589178926,3324,False,10
+E05.2,inner_validation,water_temp,60,5,2,Tree Bagging + Huber,0.14421064177108667,3324,False,3
+E05.2,inner_validation,water_temp,60,6,2,Lasso + Huber,0.15984370212572746,3324,False,11
+E05.2,inner_validation,water_temp,60,7,3,CatBoost + Tree Bagging + Lasso,0.14541667076381642,3324,False,5
+E05.2,inner_validation,water_temp,60,8,3,CatBoost + Tree Bagging + Huber,0.14195107300479365,3324,True,1
+E05.2,inner_validation,water_temp,60,9,3,CatBoost + Lasso + Huber,0.15011987250998385,3324,False,9
+E05.2,inner_validation,water_temp,60,10,3,Tree Bagging + Lasso + Huber,0.149716021697992,3324,False,7
+E05.2,inner_validation,water_temp,60,11,4,CatBoost + Tree Bagging + Lasso + Huber,0.14598957899713136,3324,False,6
+E05.2,inner_validation,ph,90,1,2,CatBoost + Tree Bagging,0.09582836935420173,3314,True,1
+E05.2,inner_validation,ph,90,2,2,CatBoost + Lasso,0.09588592865223398,3314,False,2
+E05.2,inner_validation,ph,90,3,2,CatBoost + Huber,0.09679074313067781,3314,False,6
+E05.2,inner_validation,ph,90,4,2,Tree Bagging + Lasso,0.09869550073130634,3314,False,8
+E05.2,inner_validation,ph,90,5,2,Tree Bagging + Huber,0.09883452344698165,3314,False,9
+E05.2,inner_validation,ph,90,6,2,Lasso + Huber,0.10114817310031625,3314,False,11
+E05.2,inner_validation,ph,90,7,3,CatBoost + Tree Bagging + Lasso,0.09608580282825074,3314,False,3
+E05.2,inner_validation,ph,90,8,3,CatBoost + Tree Bagging + Huber,0.09634542443872351,3314,False,4
+E05.2,inner_validation,ph,90,9,3,CatBoost + Lasso + Huber,0.09726791383272843,3314,False,7
+E05.2,inner_validation,ph,90,10,3,Tree Bagging + Lasso + Huber,0.09884510060284453,3314,False,10
+E05.2,inner_validation,ph,90,11,4,CatBoost + Tree Bagging + Lasso + Huber,0.09674547162072406,3314,False,5
+E05.2,inner_validation,turbidity,90,1,2,CatBoost + Tree Bagging,2.5369072464523184,3314,False,2
+E05.2,inner_validation,turbidity,90,2,2,CatBoost + Lasso,2.5547826588816305,3314,False,4
+E05.2,inner_validation,turbidity,90,3,2,CatBoost + Huber,2.491876908938606,3314,True,1
+E05.2,inner_validation,turbidity,90,4,2,Tree Bagging + Lasso,2.753154186078132,3314,False,11
+E05.2,inner_validation,turbidity,90,5,2,Tree Bagging + Huber,2.6508021226155196,3314,False,8
+E05.2,inner_validation,turbidity,90,6,2,Lasso + Huber,2.714914571615616,3314,False,10
+E05.2,inner_validation,turbidity,90,7,3,CatBoost + Tree Bagging + Lasso,2.598142269082126,3314,False,7
+E05.2,inner_validation,turbidity,90,8,3,CatBoost + Tree Bagging + Huber,2.5438630063588175,3314,False,3
+E05.2,inner_validation,turbidity,90,9,3,CatBoost + Lasso + Huber,2.569395456605124,3314,False,5
+E05.2,inner_validation,turbidity,90,10,3,Tree Bagging + Lasso + Huber,2.692527941198572,3314,False,9
+E05.2,inner_validation,turbidity,90,11,4,CatBoost + Tree Bagging + Lasso + Huber,2.592449810296854,3314,False,6
+E05.2,inner_validation,water_temp,90,1,2,CatBoost + Tree Bagging,0.16633470667325606,3314,True,1
+E05.2,inner_validation,water_temp,90,2,2,CatBoost + Lasso,0.1813028902823679,3314,False,9
+E05.2,inner_validation,water_temp,90,3,2,CatBoost + Huber,0.17331485804912572,3314,False,5
+E05.2,inner_validation,water_temp,90,4,2,Tree Bagging + Lasso,0.17999013886272563,3314,False,7
+E05.2,inner_validation,water_temp,90,5,2,Tree Bagging + Huber,0.1714055786277358,3314,False,3
+E05.2,inner_validation,water_temp,90,6,2,Lasso + Huber,0.19916372520908343,3314,False,11
+E05.2,inner_validation,water_temp,90,7,3,CatBoost + Tree Bagging + Lasso,0.17241541309957076,3314,False,4
+E05.2,inner_validation,water_temp,90,8,3,CatBoost + Tree Bagging + Huber,0.16759989637186906,3314,False,2
+E05.2,inner_validation,water_temp,90,9,3,CatBoost + Lasso + Huber,0.18272797847698766,3314,False,10
+E05.2,inner_validation,water_temp,90,10,3,Tree Bagging + Lasso + Huber,0.18050760376996913,3314,False,8
+E05.2,inner_validation,water_temp,90,11,4,CatBoost + Tree Bagging + Lasso + Huber,0.1742983019671169,3314,False,6

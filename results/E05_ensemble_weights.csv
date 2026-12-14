@@ -1,0 +1,145 @@
+experiment,target_variable,horizon_minutes,base_model,base_model_id,weight,development_split,status,inner_validation_start,inner_train_ratio,development_hash,solver_message
+E05.1,ph,30,CatBoost,CatBoost_tuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,30,Tree Bagging,Tree Bagging_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,30,Lasso,Lasso_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,30,Huber,Huber_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,60,CatBoost,CatBoost_tuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,60,Tree Bagging,Tree Bagging_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,60,Lasso,Lasso_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,60,Huber,Huber_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,90,CatBoost,CatBoost_tuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,90,Tree Bagging,Tree Bagging_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,90,Lasso,Lasso_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,ph,90,Huber,Huber_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,30,CatBoost,CatBoost_tuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,30,Tree Bagging,Tree Bagging_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,30,Lasso,Lasso_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,30,Huber,Huber_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,60,CatBoost,CatBoost_tuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,60,Tree Bagging,Tree Bagging_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,60,Lasso,Lasso_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,60,Huber,Huber_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,90,CatBoost,CatBoost_tuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,90,Tree Bagging,Tree Bagging_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,90,Lasso,Lasso_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,water_temp,90,Huber,Huber_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,30,CatBoost,CatBoost_tuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,30,Tree Bagging,Tree Bagging_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,30,Lasso,Lasso_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,30,Huber,Huber_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,60,CatBoost,CatBoost_tuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,60,Tree Bagging,Tree Bagging_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,60,Lasso,Lasso_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,60,Huber,Huber_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,90,CatBoost,CatBoost_tuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,90,Tree Bagging,Tree Bagging_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,90,Lasso,Lasso_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.1,turbidity,90,Huber,Huber_untuned,0.25,inner_validation,fixed_equal,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,30,CatBoost,CatBoost_tuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,30,Tree Bagging,Tree Bagging_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,30,Lasso,Lasso_untuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,30,Huber,Huber_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,60,CatBoost,CatBoost_tuned,0.3333333333333333,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,60,Tree Bagging,Tree Bagging_untuned,0.3333333333333333,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,60,Lasso,Lasso_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,60,Huber,Huber_untuned,0.3333333333333333,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,90,CatBoost,CatBoost_tuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,90,Tree Bagging,Tree Bagging_untuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,90,Lasso,Lasso_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,ph,90,Huber,Huber_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,30,CatBoost,CatBoost_tuned,0.3333333333333333,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,30,Tree Bagging,Tree Bagging_untuned,0.3333333333333333,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,30,Lasso,Lasso_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,30,Huber,Huber_untuned,0.3333333333333333,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,60,CatBoost,CatBoost_tuned,0.3333333333333333,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,60,Tree Bagging,Tree Bagging_untuned,0.3333333333333333,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,60,Lasso,Lasso_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,60,Huber,Huber_untuned,0.3333333333333333,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,90,CatBoost,CatBoost_tuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,90,Tree Bagging,Tree Bagging_untuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,90,Lasso,Lasso_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,water_temp,90,Huber,Huber_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,30,CatBoost,CatBoost_tuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,30,Tree Bagging,Tree Bagging_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,30,Lasso,Lasso_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,30,Huber,Huber_untuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,60,CatBoost,CatBoost_tuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,60,Tree Bagging,Tree Bagging_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,60,Lasso,Lasso_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,60,Huber,Huber_untuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,90,CatBoost,CatBoost_tuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,90,Tree Bagging,Tree Bagging_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,90,Lasso,Lasso_untuned,0.0,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.2,turbidity,90,Huber,Huber_untuned,0.5,inner_validation,selected_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,30,CatBoost,CatBoost_tuned,0.2571442654396181,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,30,Tree Bagging,Tree Bagging_untuned,0.24654360798568714,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,30,Lasso,Lasso_untuned,0.25032850988365646,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,30,Huber,Huber_untuned,0.24598361669103824,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,60,CatBoost,CatBoost_tuned,0.2566108158018115,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,60,Tree Bagging,Tree Bagging_untuned,0.24774875340130473,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,60,Lasso,Lasso_untuned,0.24923041439681207,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,60,Huber,Huber_untuned,0.24641001640007185,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,90,CatBoost,CatBoost_tuned,0.2620456065246698,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,90,Tree Bagging,Tree Bagging_untuned,0.24943562527351848,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,90,Lasso,Lasso_untuned,0.2458594898830745,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,ph,90,Huber,Huber_untuned,0.24265927831873707,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,30,CatBoost,CatBoost_tuned,0.2563402322792481,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,30,Tree Bagging,Tree Bagging_untuned,0.2469643124555661,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,30,Lasso,Lasso_untuned,0.245283066218521,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,30,Huber,Huber_untuned,0.2514123890466649,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,60,CatBoost,CatBoost_tuned,0.2675651710352997,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,60,Tree Bagging,Tree Bagging_untuned,0.24662431166716883,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,60,Lasso,Lasso_untuned,0.23711375124231993,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,60,Huber,Huber_untuned,0.24869676605521152,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,90,CatBoost,CatBoost_tuned,0.27371328229171954,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,90,Tree Bagging,Tree Bagging_untuned,0.2421033533381707,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,90,Lasso,Lasso_untuned,0.23410036798013859,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,turbidity,90,Huber,Huber_untuned,0.25008299638997106,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,30,CatBoost,CatBoost_tuned,0.260266107971255,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,30,Tree Bagging,Tree Bagging_untuned,0.25471038096875953,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,30,Lasso,Lasso_untuned,0.23431219629775588,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,30,Huber,Huber_untuned,0.25071131476222963,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,60,CatBoost,CatBoost_tuned,0.26833011348433355,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,60,Tree Bagging,Tree Bagging_untuned,0.26011806138494326,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,60,Lasso,Lasso_untuned,0.2250110216903496,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,60,Huber,Huber_untuned,0.24654080344037366,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,90,CatBoost,CatBoost_tuned,0.2777077430011564,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,90,Tree Bagging,Tree Bagging_untuned,0.26458459173461507,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,90,Lasso,Lasso_untuned,0.21769803347249805,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.3,water_temp,90,Huber,Huber_untuned,0.24000963179173052,inner_validation,inverse_inner_mae,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,
+E05.4,ph,30,CatBoost,CatBoost_tuned,0.6489386845496091,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,30,Tree Bagging,Tree Bagging_untuned,0.12269122676837033,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,30,Lasso,Lasso_untuned,0.18763458458888152,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,30,Huber,Huber_untuned,0.040735504093139134,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,60,CatBoost,CatBoost_tuned,0.5847624522895953,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,60,Tree Bagging,Tree Bagging_untuned,0.19521356780128488,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,60,Lasso,Lasso_untuned,0.13711824603106781,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,60,Huber,Huber_untuned,0.08290573387805193,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,90,CatBoost,CatBoost_tuned,0.7232902104552511,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,90,Tree Bagging,Tree Bagging_untuned,0.09710364390012001,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,90,Lasso,Lasso_untuned,0.17960614564462896,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,ph,90,Huber,Huber_untuned,0.0,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,30,CatBoost,CatBoost_tuned,0.6094018747700763,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,30,Tree Bagging,Tree Bagging_untuned,0.22450611568139855,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,30,Lasso,Lasso_untuned,0.0,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,30,Huber,Huber_untuned,0.1660920095485252,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,60,CatBoost,CatBoost_tuned,0.5212741583609044,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,60,Tree Bagging,Tree Bagging_untuned,0.3286575743858388,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,60,Lasso,Lasso_untuned,0.0,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,60,Huber,Huber_untuned,0.15006826725325673,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,90,CatBoost,CatBoost_tuned,0.6639653242895368,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,90,Tree Bagging,Tree Bagging_untuned,0.28357649719294625,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,90,Lasso,Lasso_untuned,0.0,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,water_temp,90,Huber,Huber_untuned,0.05245817851751696,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,30,CatBoost,CatBoost_tuned,0.6479287772173562,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,30,Tree Bagging,Tree Bagging_untuned,0.0,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,30,Lasso,Lasso_untuned,0.0,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,30,Huber,Huber_untuned,0.3520712227826438,inner_validation,optimized,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,60,CatBoost,CatBoost_tuned,1.0,inner_validation,optimized_single_model,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,60,Tree Bagging,Tree Bagging_untuned,0.0,inner_validation,optimized_single_model,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,60,Lasso,Lasso_untuned,0.0,inner_validation,optimized_single_model,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,60,Huber,Huber_untuned,0.0,inner_validation,optimized_single_model,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,90,CatBoost,CatBoost_tuned,1.0,inner_validation,optimized_single_model,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,90,Tree Bagging,Tree Bagging_untuned,0.0,inner_validation,optimized_single_model,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,90,Lasso,Lasso_untuned,0.0,inner_validation,optimized_single_model,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+E05.4,turbidity,90,Huber,Huber_untuned,0.0,inner_validation,optimized_single_model,2026-10-06 14:38:02+07:00,0.8,c659f439fc8f978896a39d75e75c4b512e58006366a6d0a43db36372eb8c5dde,Optimization terminated successfully. (HiGHS Status 7: Optimal)
