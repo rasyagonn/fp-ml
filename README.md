@@ -73,7 +73,7 @@ fp-ml/
 
 ## Referensi
 
-- **Credit Paper**: https://www.mdpi.com/2073-4441/17/1/82
+- **Credit Paper**: https://arxiv.org/abs/2309.16951
 - **Asal Dataset IoT**:
   - [Kolam Ponorogo](https://kolamponorogo.netlify.app)
   - [Papan Pemuka Semua Kolam](https://papanpemukasemuakolam.netlify.app)
