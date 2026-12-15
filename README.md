@@ -64,9 +64,9 @@ fp-ml/
 | No | Nama | NRP | Pembagian Skenario |
 |---:|---|---|---|
 | 1 | Vincent Valentino | `5054251016` | **E04** — Individual Model Optimization |
-| 2 | Sandi Suryo | `5054251020` | **E03** — Advanced Feature Engineering |
-| 3 | Muhammad Fardan Hafidz | `5054251021` | **E05** — Ensemble Forecasting Optimization |
-| 4 | Rasya Gonawir | `5054251032` | **E01** — Baseline Machine Learning |
+| 2 | Sandi Suryo Nugroho | `5054251020` | **E03** — Advanced Feature Engineering |
+| 3 | Rasya Gonawi | `5054251021` | **E05** — Ensemble Forecasting Optimization |
+| 4 | Muhammad Fardan Hafidz | `5054251032` | **E01** — Baseline Machine Learning |
 | 5 | Maulana Ryhs Pradana | `5054251041` | **E02** — Lag-Based Forecasting |
 
 ---
