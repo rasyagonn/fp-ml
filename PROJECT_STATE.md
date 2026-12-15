@@ -123,6 +123,11 @@ Path relatif terhadap folder proyek. Semua hash dihitung dengan SHA-256.
 - CatBoost E04 mengungguli E01 pada sembilan tugas. E05.4 mengungguli E04 pada pH T+30 dan T+90, seri pada kekeruhan T+60 dan T+90 karena bobot CatBoost 100%, dan kalah pada lima tugas lain. Kekeruhan T+30 mencatat kenaikan MAE relatif terbesar terhadap E04, sebesar 36,07%. E04 memperoleh MAE makro relatif terbaik pada locked test. Konfigurasi dan bobot dipertahankan sesuai freeze.
 - Notebook menyimpan empat visualisasi. Prediksi, metrik, dan perbandingan locked test tersedia di `results/final_test_predictions.csv`, `results/final_test_metrics.csv`, dan `results/final_test_comparison.csv`. Hasil berlaku untuk satu periode test kronologis dan tidak menetapkan signifikansi statistik.
 
+## Perbandingan semua skenario pada test | 15 Desember 2026
+
+- Notebook 06 membandingkan E01–E04 dan E05.1–E05.4 dalam satu figur. Panel kiri menunjukkan penurunan MAE makro terhadap E01, dan panel kanan menunjukkan perubahan MAE per tugas terhadap E04. Seluruh delapan skenario memakai 32.049 pasangan test resmi yang sama. E02 dan E03 direkonstruksi dengan konfigurasi asli pada train dan diperiksa terhadap prediksi validation tersimpan. Varian E05 memakai bobot tersimpan sebelum test.
+- Penurunan MAE makro terhadap E01 adalah 13,34% untuk E02, −13,05% untuk E03, 27,00% untuk E04, 5,61% untuk E05.1, 2,11% untuk E05.2, 6,08% untuk E05.3, dan 20,61% untuk E05.4. E04 unggul secara makro. E05.4 adalah varian ensemble terbaik dan memiliki MAE makro relatif 8,55% lebih tinggi daripada E04. Hasil evaluasi final E01/E04/E05.4 yang sudah tersimpan cocok secara byte setelah notebook dijalankan ulang.
+
 ## Open questions
 
 - Sumber logger asli, arti kode sensor, satuan dan kalibrasi turbidity, dan batas ukur belum dikonfirmasi. Flag untuk bacaan 0/100, lonjakan, serta rentetan nilai tidak mengubah label sensor secara otomatis.
